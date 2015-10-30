@@ -13,4 +13,4 @@
 4. Next, discuss the conditions, institutions and systems that reinforce this problem. Write these in the roots.
 5. Gather together and discuss each of the problem trees. Are there important commonalities or differences?
 
-After the problem tree, we identified solutions at the individual, community, national and international level using Solution Grids.
+After the problem tree, we identified solutions at the individual, community, national and global level using Solution Grids.
