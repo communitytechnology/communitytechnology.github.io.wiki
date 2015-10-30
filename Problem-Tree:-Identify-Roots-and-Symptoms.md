@@ -1,6 +1,6 @@
 ## Problem Tree: Identify Roots and Symptoms
 
-**Goal:** Identify structural roots and resultant symptoms of digital justice issues. This is a common, highly flexible popular education tool--this is a short, simple version that we used with groups already working on community infrastructure projects.
+**Goal:** Identify structural roots and resultant symptoms of digital justice issues. Problem trees are a common, highly flexible popular education tool--this is a short, simple version that we used with groups already working on community infrastructure projects.
 
 **Time Required:** 1 hour.
 
