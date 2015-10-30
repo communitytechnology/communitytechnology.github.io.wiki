@@ -6,8 +6,7 @@ The Peer Consultancy is a method of coming together to help another group solve 
 
 **Time:** 1 hour, 5 minutes.
 
-**Preparation:**    
-Before the activity, the group with the problem should have time to prepare a description of the problem they want to discuss (in the format provided below).
+**Preparation:** Before the activity, the group with the problem should have time to prepare a description of the problem they want to discuss (in the format provided below).
 
 ###Steps
 **[5 min]** The facilitator briefly describes the process below with the group, so that everyone knows what to expect. 
