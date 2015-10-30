@@ -4,17 +4,22 @@ The Peer Consultancy is a method of coming together to help another group solve 
 
 **Goal:** Work together to solve a problem brought by one of the participants.
 
-**Time:** 1 hour.
+**Time:** 1 hour, 5 minutes.
 
-**[10 min]** The group presents their problem:
+**Preparation:**    
+Before the activity, the group with the problem should have time to prepare a description of the problem they want to discuss (in the format provided below).
 
-- Describe Project
-- Summarize the situation that is prompting your question or dilemma
-- Issue or question you have for the group.
-- What you want to get out of the conversation (feedback/group as sounding board, collective brainstorm new approaches, hear other’s experiences, specific recommendations, etc.)
+###Steps
+**[5 min]** The facilitator briefly describes the process below with the group, so that everyone knows what to expect. 
 
-[**5 min**] People can ask clarifying questions to make sure they understand the problem.
+**[10 min]** The group presents their problem, in this format:  
+  - Describe the project.
+  - Summarize the situation that is prompting your question or dilemma.
+  - Define the issue or question you have for the group.
+  - What you want to get out of the conversation (feedback/group as sounding board, collective brainstorm new approaches, hear other’s experiences, specific recommendations, etc.)
 
-[**30 min**] The group discusses the problem with NO RESPONSE OR COMMENT from the group presenting the problem, unless something needs to be clarified.
+[**5 min**]  People can ask clarifying questions to make sure they understand the problem. 
 
-[**15 min**] The group presenting the problem joins the conversation.
+[**30 min**] The rest of the group discusses the problem with NO RESPONSE OR COMMENT from the group presenting the problem, unless something needs to be clarified. The facilitator should be strict about this rule.
+
+[**15 min**] The group presenting the problem joins the conversation. 
