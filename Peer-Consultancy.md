@@ -1,6 +1,6 @@
 ##Peer Consultancy
 
-The Peer Consultancy is a method of coming together to help another group solve challenges in their projects. The Detroit Community Technology Project shared this method in Brazil with a gathering of groups working on community infrastructure. In that gathering, the problem was posed by Nuvem, a group building communications infrastructure in Fumaça. They wanted suggestions about expanding the level of involvement and ownership in the town. 
+The Peer Consultancy is a method of coming together to help another group solve challenges in their projects. The Detroit Community Technology Project shared this method in Brazil with a gathering of groups working on community infrastructure. In that gathering, the problem was posed by Nuvem, a group building communications infrastructure in Fumaça. They wanted suggestions about expanding the level of community involvement and shared ownership over the network. 
 
 **Goal:** Work together to solve a problem brought by one of the participants.
 
