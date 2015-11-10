@@ -1,2 +1,2 @@
-# Life Mapping Excercise #
+## Mapping the history of a person or group ##
 
